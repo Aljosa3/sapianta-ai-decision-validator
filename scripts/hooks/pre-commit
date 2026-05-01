@@ -1,0 +1,151 @@
+#!/bin/sh
+
+# ------------------------------------------------
+# 0️⃣ PROMOTION GATE CHECK
+# ------------------------------------------------
+
+echo ""
+echo "---------------------------------------------"
+echo "Running Promotion Gate v0.2..."
+echo "---------------------------------------------"
+
+OUTPUT=$(python3 tools/governance/promotion_gate_v02.py --staged)
+PG_STATUS=$?
+
+echo "$OUTPUT"
+
+# Fail-closed if Promotion Gate itself fails
+if [ $PG_STATUS -ne 0 ]; then
+    echo ""
+    echo "❌ Commit blocked: Promotion Gate execution failed."
+    exit 1
+fi
+
+# Detect STRUCTURAL classification
+echo "$OUTPUT" | grep -q "Change Classification: STRUCTURAL"
+if [ $? -eq 0 ]; then
+    echo ""
+    echo "❌ Commit blocked: STRUCTURAL change detected."
+    echo ""
+    echo "If intentional, run:"
+    echo "SAPIANTA_APPROVE_STRUCTURAL=1 git commit ..."
+    echo ""
+
+    if [ "${SAPIANTA_APPROVE_STRUCTURAL:-0}" != "1" ]; then
+        exit 1
+    fi
+
+    echo "⚠ STRUCTURAL override accepted."
+fi
+
+
+echo ""
+echo "---------------------------------------------"
+echo "SAPIANTA PRE-COMMIT VALIDATION"
+echo "---------------------------------------------"
+
+# ------------------------------------------------
+# 1️⃣ IGL INIT CHECK
+# ------------------------------------------------
+
+echo ""
+echo "Running IGL Init Check..."
+python3 sapianta/igl/igl_init.py sapianta/chat/
+IGL_STATUS=$?
+
+if [ $IGL_STATUS -ne 0 ]; then
+    echo ""
+    echo "❌ Commit blocked: IGL init check failed."
+    exit 1
+fi
+
+
+# ------------------------------------------------
+# 2️⃣ KERNEL BOUNDARY CHECK
+# ------------------------------------------------
+
+echo ""
+echo "Running Kernel Boundary Check..."
+python3 scripts/kernel_boundary_check.py
+KERNEL_STATUS=$?
+
+if [ $KERNEL_STATUS -ne 0 ]; then
+    echo ""
+    echo "❌ Commit blocked: Kernel boundary violation detected."
+    echo "Fix namespace violations before committing."
+    exit 1
+fi
+
+
+# ------------------------------------------------
+# 3️⃣ KERNEL LAYER DEPENDENCY CHECK
+# ------------------------------------------------
+
+echo ""
+echo "Running Kernel Layer Dependency Check..."
+python3 scripts/kernel_layer_dependency_check.py
+LAYER_STATUS=$?
+
+if [ $LAYER_STATUS -ne 0 ]; then
+    echo ""
+    echo "❌ Commit blocked: Layer dependency violation detected."
+    echo "Resolve illegal cross-layer imports before committing."
+    exit 1
+fi
+
+
+# ------------------------------------------------
+# 4️⃣ KERNEL DETERMINISM CHECK
+# ------------------------------------------------
+
+echo ""
+echo "Running Kernel Determinism Check..."
+python3 scripts/kernel_determinism_check.py
+DET_STATUS=$?
+
+if [ $DET_STATUS -ne 0 ]; then
+    echo ""
+    echo "❌ Commit blocked: Kernel determinism violation detected."
+    echo "Remove nondeterministic constructs from Layer 0."
+    exit 1
+fi
+
+
+# ------------------------------------------------
+# 5️⃣ KERNEL RUNTIME REPEATABILITY TEST
+# ------------------------------------------------
+
+echo ""
+echo "Running Kernel Runtime Repeatability Test..."
+python3 scripts/kernel_repeatability_test.py
+REP_STATUS=$?
+
+if [ $REP_STATUS -ne 0 ]; then
+    echo ""
+    echo "❌ Commit blocked: Kernel runtime is not repeatable."
+    exit 1
+fi
+
+
+# ------------------------------------------------
+# 6️⃣ LAYER 0 FREEZE CHECK
+# ------------------------------------------------
+
+echo ""
+echo "Running Layer 0 Freeze Check..."
+python3 scripts/check_layer_freeze.py
+FREEZE_STATUS=$?
+
+if [ $FREEZE_STATUS -ne 0 ]; then
+    echo ""
+    echo "❌ Commit blocked: Layer 0 freeze violation detected."
+    echo "Locked files cannot be modified without governance override."
+    exit 1
+fi
+
+
+echo ""
+echo "---------------------------------------------"
+echo "✅ All pre-commit checks passed."
+echo "---------------------------------------------"
+exit 0

@@ -1,0 +1,205 @@
+# ============================================================
+# SAPIANTA — Canonical .gitignore (UPDATED v2)
+# ============================================================
+
+# ------------------------------------------------------------
+# Build artefacts (generated, reproducible, never committed)
+# ------------------------------------------------------------
+generated_output/
+build_plan.json
+out.md
+response.json
+out/
+artifacts/
+dist/
+build/
+*.egg-info/
+
+# ------------------------------------------------------------
+# Python runtime artefacts
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ------------------------------------------------------------
+# Virtual environments
+# ------------------------------------------------------------
+.venv/
+venv/
+env/
+
+# ------------------------------------------------------------
+# Environment / Secrets (NEVER COMMIT)
+# ------------------------------------------------------------
+.env
+.env.*
+*.env
+.envrc
+secrets.json
+credentials.json
+ibkr_credentials.json
+api_keys.json
+
+# ------------------------------------------------------------
+# IBKR / Trading runtime artefacts
+# ------------------------------------------------------------
+ibkr_logs/
+ibkr_session/
+*.ibkr_state.json
+execution_cache/
+order_cache/
+replay_cache/
+
+# ------------------------------------------------------------
+# Sandbox / audits (non-canonical runtime data)
+# ------------------------------------------------------------
+sandbox/
+audit_logs/
+
+# ------------------------------------------------------------
+# Experimental development areas (never canonical)
+# ------------------------------------------------------------
+experimental/
+prototype/
+research/
+playground/
+
+# ------------------------------------------------------------
+# Local artifacts discovered in repo
+# ------------------------------------------------------------
+artifact.json
+git_status_snapshot.txt
+
+# ------------------------------------------------------------
+# Local install scripts / bootstrap experiments
+# ------------------------------------------------------------
+block1_full_install.sh
+block2_authority_install.sh
+
+# ------------------------------------------------------------
+# IDE / Editor
+# ------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ------------------------------------------------------------
+# OS artefacts
+# ------------------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------------------------------------------
+# Logs / temp
+# ------------------------------------------------------------
+*.log
+*.out
+*.err
+.tmp/
+.cache/
+temp/
+tmp/
+
+# ------------------------------------------------------------
+# Jupyter
+# ------------------------------------------------------------
+.ipynb_checkpoints/
+
+# ------------------------------------------------------------
+# Test artefacts (generated only)
+# ------------------------------------------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# ------------------------------------------------------------
+# Binary / compiled modules
+# ------------------------------------------------------------
+*.so
+*.dylib
+*.dll
+*.exe
+
+# ============================================================
+# 🔥 SAPIANTA RUNTIME (CRITICAL)
+# ============================================================
+
+# IGNORE generated runtime artefacts
+runtime/development/generated/
+runtime/development/dev_outcomes.jsonl
+runtime/development/*.json
+runtime/history/*.jsonl
+
+# ------------------------------------------------------------
+# Explicit NON-ignore (canonical domains)
+# ------------------------------------------------------------
+!governance/**
+!runtime/**
+!sapianta_chat/**
+!srs/**
+!docs/**
+!tests/**
+!src/**
+
+# ------------------------------------------------------------
+# 🔥 RE-OVERRIDE (CRITICAL FIX)
+# ------------------------------------------------------------
+
+# ponovno ignoriraj generated (ker !runtime/** override-a)
+runtime/development/generated/
+runtime/development/generated/**
+
+# ------------------------------------------------------------
+# Enforce runtime cleanliness
+# ------------------------------------------------------------
+runtime/**/__pycache__/
+runtime/**/*.pyc
+
+# ------------------------------------------------------------
+# Enforce test cleanliness
+# ------------------------------------------------------------
+tests/**/__pycache__/
+tests/**/*.pyc
+
+# ------------------------------------------------------------
+# Python bytecode
+# ------------------------------------------------------------
+*.pyc
+*.pyo
+
+# ------------------------------------------------------------
+# Specific runtime files
+# ------------------------------------------------------------
+runtime/development/task_registry.json
+runtime/development/dev_metrics.json
+runtime/development/fix_memory_store.json
+runtime/development/ccs/cert_registry.json
+
+# ============================================================
+# 🔥 FINAL RUNTIME OVERRIDES (AI FIREWALL / AUDIT FIX)
+# ============================================================
+
+# audit logs (NE SMEJO v git)
+runtime/audit_logs/
+runtime/audit_logs/**
+
+# generated execution folders
+runtime/development/generated/
+runtime/development/generated/**
+
+# pytest + cache (za vsak runtime nivo)
+runtime/**/.pytest_cache/
+runtime/**/__pycache__/
+runtime/**/*.pyc
+
+# generic generated dirs anywhere
+**/generated/
+
+# dodatno (varnost)
+*.logvenv_firewall/
+
+# crypto keys (NEVER COMMIT)
+*.pem

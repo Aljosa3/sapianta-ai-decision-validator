@@ -1,0 +1,573 @@
+nohup: ignoring input
+INFO:     Started server process [26706]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     46.122.65.233:47445 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47445 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47445 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47445 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [26706]
+while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27079]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27080]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27104]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27119]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27142]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27143]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27144]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27145]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27146]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27147]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27148]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27149]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27150]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27151]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27152]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27153]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27156]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27157]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27158]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27159]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27160]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27161]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27162]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27163]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27164]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27165]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27166]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27167]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27168]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27171]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27172]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27173]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27181]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27189]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27190]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27194]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27195]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27196]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27197]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27198]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27199]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27200]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27201]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27203]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27204]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27212]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [27225]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     46.122.65.233:47447 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47447 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [27225]
+INFO:     Started server process [27599]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     46.122.65.233:47449 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47449 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47451 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47451 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47456 - "POST /firewall/validate HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47457 - "GET /audit-viewer/val_6de8a39d HTTP/1.1" 200 OK
+INFO:     45.135.193.131:34900 - "POST / HTTP/1.1" 404 Not Found
+INFO:     46.122.65.233:47462 - "GET /audit-viewer/val_6de8a39d HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47463 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47463 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47465 - "POST /firewall/validate HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47468 - "GET /audit-viewer/val_50b84202 HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47474 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47474 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47476 - "POST /firewall/validate HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47477 - "GET /audit-viewer/val_859b19cf HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [27599]
+INFO:     Started server process [28191]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     46.122.65.233:47482 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47482 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47484 - "POST /firewall/validate HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47485 - "GET /audit-viewer/val_83aec944 HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47490 - "POST /firewall/validate HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47491 - "GET /audit-viewer/val_6def1aea HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47681 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47681 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47683 - "POST /firewall/validate HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47685 - "GET /audit-viewer/val_1b359083 HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47685 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [28191]
+INFO:     Started server process [28683]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     46.122.65.233:47689 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47689 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47690 - "POST /firewall/validate HTTP/1.1" 200 OK
+INFO:     104.243.43.7:55674 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     46.122.65.233:47694 - "POST /firewall/validate HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47696 - "POST /firewall/validate HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47697 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47697 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47698 - "POST /firewall/validate HTTP/1.1" 200 OK
+INFO:     45.135.193.131:39298 - "POST / HTTP/1.1" 404 Not Found
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [28683]
+INFO:     Started server process [28923]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     46.122.65.233:47713 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47713 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47714 - "POST /firewall/validate HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47716 - "POST /firewall/validate HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47718 - "GET /audit-viewer/val_56fbdb1a HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47718 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     46.122.65.233:47721 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47721 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47723 - "POST /firewall/validate HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47724 - "GET /audit-viewer/val_36f0d41d HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47724 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [28923]
+INFO:     Started server process [29218]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     46.122.65.233:47729 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47729 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47731 - "POST /firewall/validate HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47733 - "GET /audit-viewer/val_a5fa21d1 HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47733 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     46.122.65.233:47738 - "GET /audit-viewer/val_a5fa21d1 HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47738 - "GET /audit-viewer/val_a5fa21d1 HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47739 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47739 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47739 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47739 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [29218]
+INFO:     Started server process [29904]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     46.122.65.233:47960 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47960 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47961 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47961 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47967 - "POST /firewall/validate HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47974 - "GET /audit-viewer/val_39dbf1bd HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47974 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     46.122.65.233:47987 - "POST /firewall/validate HTTP/1.1" 200 OK
+INFO:     46.122.65.233:47988 - "GET /audit-viewer/val_7baca571 HTTP/1.1" 200 OK
+INFO:     45.135.193.131:54010 - "POST / HTTP/1.1" 404 Not Found
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [29904]
+INFO:     Started server process [30129]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     46.122.65.233:48176 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:48176 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     46.122.65.233:48177 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.122.65.233:48177 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     46.122.65.233:48178 - "POST /firewall/validate HTTP/1.1" 200 OK
+INFO:     46.122.65.233:48180 - "GET /audit-viewer/val_1a910f48 HTTP/1.1" 200 OK
+INFO:     64.62.197.32:33480 - "GET / HTTP/1.1" 404 Not Found
+INFO:     64.62.197.46:30189 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     64.62.197.32:24975 - "GET http%3A//api.ipify.org/?format=json HTTP/1.1" 404 Not Found
+INFO:     64.62.197.45:62353 - "CONNECT www.shadowserver.org%3A443 HTTP/1.1" 404 Not Found
+INFO:     45.135.193.131:5364 - "POST /session HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.189:31080 - "GET / HTTP/1.1" 404 Not Found
+INFO:     66.132.172.189:31112 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.189:23906 - "POST /mcp HTTP/1.1" 404 Not Found
+INFO:     66.132.172.189:23926 - "POST /jsonrpc HTTP/1.1" 404 Not Found
+INFO:     66.132.172.189:23946 - "POST / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.189:43404 - "GET /wiki HTTP/1.1" 404 Not Found
+INFO:     85.217.140.28:55560 - "GET / HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:35552 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     165.154.138.79:47274 - "GET / HTTP/1.1" 404 Not Found
+INFO:     165.154.138.79:47288 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     165.154.138.79:47302 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     165.154.138.79:47310 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     165.154.138.79:47312 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     165.154.138.79:47318 - "GET /mcp HTTP/1.1" 404 Not Found
+INFO:     165.154.138.79:47332 - "GET /mcp-sse HTTP/1.1" 404 Not Found
+INFO:     165.154.138.79:47338 - "GET /get_server_info HTTP/1.1" 404 Not Found
+INFO:     165.154.138.79:47350 - "POST /update_weights_from_tensor HTTP/1.1" 404 Not Found
+INFO:     87.236.176.146:51589 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     87.121.79.59:50234 - "GET / HTTP/1.1" 404 Not Found
+INFO:     198.235.24.24:62034 - "GET / HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:52220 - "GET /server.ejs HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:52238 - "GET /server.mjs HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:52234 - "GET /server.cjs HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:52242 - "GET /server.ts HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:52260 - "GET /index.cjs HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:52252 - "GET /index.ejs HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:52270 - "GET /index.mjs HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:52282 - "GET /index.ts HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     147.185.132.72:59466 - "GET /v1/metadata HTTP/1.1" 404 Not Found
+INFO:     205.210.31.67:58010 - "GET /metrics HTTP/1.1" 404 Not Found
+INFO:     205.210.31.242:60414 - "GET /metrics HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:58190 - "GET /server.js HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:58204 - "GET /api/server.js HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:58212 - "GET /backend/server.js HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:58220 - "GET /backend/src/server.js HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:58224 - "GET /bot/server.js HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:58228 - "GET /server/server.js HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:58240 - "GET /src/server.js HTTP/1.1" 404 Not Found
+INFO:     65.49.20.68:45136 - "GET / HTTP/1.1" 404 Not Found
+INFO:     65.49.20.88:27859 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     65.49.20.120:43961 - "GET http%3A//api.ipify.org/?format=json HTTP/1.1" 404 Not Found
+INFO:     65.49.20.112:46795 - "CONNECT www.shadowserver.org%3A443 HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:58308 - "GET /index.js HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:58314 - "GET /api/index.js HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:58320 - "GET /backend/index.js HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:58326 - "GET /backend/src/index.js HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:58328 - "GET /bot/index.js HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:58344 - "GET /server/index.js HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:58350 - "GET /src/index.js HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     139.162.101.16:50758 - "GET / HTTP/1.1" 404 Not Found
+INFO:     139.162.101.16:50766 - "GET /login HTTP/1.1" 404 Not Found
+INFO:     139.162.101.16:50770 - "GET /AGENTS.md HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:37932 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:37944 - "GET /.env.production HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:37946 - "GET /src/.env HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:37960 - "GET /backend/.env HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:37966 - "GET /server/.env HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:37980 - "GET /bot/.env HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:39124 - "GET /ecosystem.config.js HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:39130 - "GET /src/ecosystem.config.js HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:35320 - "GET /deploy.sh HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:35328 - "GET /build.sh HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:35334 - "GET /start.sh HTTP/1.1" 404 Not Found
+INFO:     66.132.172.193:26690 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.193:26822 - "GET / HTTP/1.1" 404 Not Found
+INFO:     66.132.172.193:46172 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.193:46194 - "POST /mcp HTTP/1.1" 404 Not Found
+INFO:     66.132.172.193:46200 - "POST /jsonrpc HTTP/1.1" 404 Not Found
+INFO:     66.132.172.193:46214 - "POST / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.193:13728 - "GET /login HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:51202 - "GET /DEPLOY.md HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:51210 - "GET /README.md HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:51220 - "GET /docs.md HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     104.243.34.165:45992 - "GET / HTTP/1.1" 404 Not Found
+INFO:     104.243.34.165:46006 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     104.243.34.165:45992 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     104.243.34.165:46006 - "GET /mcp HTTP/1.1" 404 Not Found
+INFO:     104.243.34.165:45992 - "GET /.well-known/mcp.json HTTP/1.1" 404 Not Found
+INFO:     104.243.34.165:46006 - "GET /.well-known/agent.json HTTP/1.1" 404 Not Found
+INFO:     104.243.34.165:45992 - "GET /invocations HTTP/1.1" 404 Not Found
+INFO:     160.119.76.43:55436 - "GET / HTTP/1.1" 404 Not Found
+INFO:     3.129.187.38:54140 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     3.129.187.38:41732 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     87.121.79.59:56822 - "GET /package.json HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:56838 - "GET /server/package.json HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:56832 - "GET /src/package.json HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:56844 - "GET /api/package.json HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:56850 - "GET /bot/package.json HTTP/1.1" 404 Not Found
+INFO:     87.121.79.59:56866 - "GET /backend/package.json HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     160.119.76.43:51846 - "GET / HTTP/1.1" 404 Not Found
+INFO:     160.119.76.43:51854 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     160.119.76.43:51856 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     160.119.76.43:51860 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     174.138.90.228:38706 - "GET / HTTP/1.1" 404 Not Found
+INFO:     174.138.90.228:38718 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     91.230.168.132:48843 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.230.168.237:33781 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     198.235.24.135:63190 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     5.61.209.224:43538 - "GET /../../../../../../etc/passwd HTTP/1.1" 404 Not Found
+INFO:     92.180.72.62:42016 - "GET / HTTP/1.0" 404 Not Found
+INFO:     89.248.168.227:56944 - "GET /%27%22%3E%3Cspan%20style%3D%27text-decoration%3Aunderline HTTP/1.1" 404 Not Found
+INFO:     199.45.155.86:25946 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.155.86:2232 - "GET / HTTP/1.1" 404 Not Found
+INFO:     199.45.155.86:2248 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.155.86:2290 - "POST /mcp HTTP/1.1" 404 Not Found
+INFO:     199.45.155.86:2300 - "POST /jsonrpc HTTP/1.1" 404 Not Found
+INFO:     199.45.155.86:2302 - "POST / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.155.86:43482 - "GET /wiki HTTP/1.1" 404 Not Found
+INFO:     64.62.197.227:34804 - "GET / HTTP/1.1" 404 Not Found
+INFO:     64.62.197.241:10727 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     64.62.197.239:63517 - "GET http%3A//api.ipify.org/?format=json HTTP/1.1" 404 Not Found
+INFO:     64.62.197.237:24107 - "CONNECT www.shadowserver.org%3A443 HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     85.11.183.19:52108 - "GET / HTTP/1.1" 404 Not Found
+INFO:     176.65.149.35:36454 - "GET / HTTP/1.1" 404 Not Found
+INFO:     147.185.132.88:63310 - "GET / HTTP/1.1" 404 Not Found

@@ -1,0 +1,669 @@
+{
+  "generated_at": "2026-03-13T11:07:28.628404+00:00",
+  "modules": [
+    "runtime/__init__.py",
+    "runtime/analytics/decision_metrics.py",
+    "runtime/analytics/outcome_engine.py",
+    "runtime/artifacts/__init__.py",
+    "runtime/artifacts/artifact_registry.py",
+    "runtime/canon_reader.py",
+    "runtime/credit/credit_sim_v0_1.py",
+    "runtime/development/architecture_agent.py",
+    "runtime/development/capability_gap_detector.py",
+    "runtime/development/code_generator.py",
+    "runtime/development/dev_orchestrator.py",
+    "runtime/development/mutation_validator.py",
+    "runtime/domain_contract.py",
+    "runtime/domains/trading/decision_to_intent.py",
+    "runtime/engine/__init__.py",
+    "runtime/engine/decision_envelope_builder.py",
+    "runtime/engine/decision_spine.py",
+    "runtime/engine/dry_run_engine.py",
+    "runtime/engine/enforcement_mapper.py",
+    "runtime/engine/ledger_writer.py",
+    "runtime/engine/policy_engine.py",
+    "runtime/engine/proposal_validator.py",
+    "runtime/evolution/__init__.py",
+    "runtime/evolution/evolution_engine.py",
+    "runtime/evolution/fitness_engine.py",
+    "runtime/evolution/fitness_metrics.py",
+    "runtime/evolution/generation_manager.py",
+    "runtime/evolution/genome_population.py",
+    "runtime/evolution/regime_strategy_evaluator.py",
+    "runtime/evolution/research_supervisor.py",
+    "runtime/evolution/strategy_evaluator.py",
+    "runtime/evolution/strategy_genome.py",
+    "runtime/evolution/strategy_mutation_engine.py",
+    "runtime/evolution/strategy_promotion_gate.py",
+    "runtime/evolution/strategy_registry.py",
+    "runtime/evolution/strategy_search.py",
+    "runtime/examples/__init__.py",
+    "runtime/examples/run_first_experiment.py",
+    "runtime/examples/run_research_cycle.py",
+    "runtime/examples/simple_strategy.py",
+    "runtime/execution_backend.py",
+    "runtime/experiments/experiment_engine.py",
+    "runtime/experiments/experiment_engine_market_adapter.py",
+    "runtime/governance/__init__.py",
+    "runtime/governance/chain_verifier.py",
+    "runtime/governance/decision_envelope.py",
+    "runtime/governance/execution_boundary.py",
+    "runtime/governance/governance_audit.py",
+    "runtime/governance/replay_engine.py",
+    "runtime/governance/run_manifest.py",
+    "runtime/hds_boundary.py",
+    "runtime/hds_guard.py",
+    "runtime/hds_schema.py",
+    "runtime/history/ledger_integrity.py",
+    "runtime/layer2/__init__.py",
+    "runtime/layer2/audit_trace_collector.py",
+    "runtime/layer2/control_engine.py",
+    "runtime/layer2/exceptions.py",
+    "runtime/layer2/invariant_guard.py",
+    "runtime/layer2/policy_evaluator.py",
+    "runtime/layer2/state_guard.py",
+    "runtime/layer2/state_transition_executor.py",
+    "runtime/layer2/transition_contract.py",
+    "runtime/ledger/decision_ledger.py",
+    "runtime/market/market_regime_engine.py",
+    "runtime/market/market_simulator.py",
+    "runtime/market/regime_detector.py",
+    "runtime/market/transaction_cost_engine.py",
+    "runtime/memory/strategy_memory.py",
+    "runtime/models/__init__.py",
+    "runtime/models/dry_run_result.py",
+    "runtime/models/enforcement_level.py",
+    "runtime/models/execution_intent.py",
+    "runtime/models/runtime_context.py",
+    "runtime/modules/credit_validation/credit_domain_policy.py",
+    "runtime/modules/credit_validation/examples/demo_credit_case_v1.py",
+    "runtime/modules/credit_validation/examples/industrial_demo_v1.py",
+    "runtime/modules/credit_validation/policy.py",
+    "runtime/modules/credit_validation/validator.py",
+    "runtime/modules/trading_validation/correlation_penalty.py",
+    "runtime/modules/trading_validation/policy.py",
+    "runtime/modules/trading_validation/trading_policy.py",
+    "runtime/modules/trading_validation/validator.py",
+    "runtime/orchestrator/runtime_loop.py",
+    "runtime/portfolio/portfolio_engine.py",
+    "runtime/production/strategy_promotion_engine.py",
+    "runtime/production/trading_runner.py",
+    "runtime/promotion/__init__.py",
+    "runtime/promotion/promotion_engine.py",
+    "runtime/promotion/promotion_gate.py",
+    "runtime/replay/replay_divergence.py",
+    "runtime/replay/replay_engine.py",
+    "runtime/research/__init__.py",
+    "runtime/research/evaluation_engine.py",
+    "runtime/research/experiment_database.py",
+    "runtime/research/experiment_engine.py",
+    "runtime/research/experiment_runner.py",
+    "runtime/research/idea_engine.py",
+    "runtime/research/performance_feedback_engine.py",
+    "runtime/research/regime_analyzer.py",
+    "runtime/research/research_orchestrator.py",
+    "runtime/research/strategy_optimizer.py",
+    "runtime/research/strategy_registry.py",
+    "runtime/safety/runtime_risk_guard.py",
+    "runtime/scenarios/scenario_engine.py",
+    "runtime/signals/runtime_signal_manager.py",
+    "runtime/strategies/strategy_executor.py",
+    "runtime/strategies/strategy_registry.py",
+    "runtime/strategies/strategy_selector.py",
+    "runtime/system/architecture_graph.py",
+    "runtime/system/auto_research_trigger.py",
+    "runtime/system/autonomous_cycle.py",
+    "runtime/system/autonomy_controller.py",
+    "runtime/system/evolution_log.py",
+    "runtime/system/system_knowledge.py",
+    "runtime/system/system_map.py",
+    "runtime/trading/config_loader.py",
+    "runtime/trading/deterministic_utils.py",
+    "runtime/trading/ranking_engine.py",
+    "runtime/trading/rolling_sim_v0_1.py",
+    "runtime/trading/scoring_components.py",
+    "runtime/validation/block3_boundary_validator.py",
+    "runtime/validation/replay_validator.py"
+  ],
+  "capabilities": [
+    "experiment_execution",
+    "experiment_memory",
+    "market_simulation",
+    "portfolio_engine",
+    "regime_analysis",
+    "regime_detection",
+    "strategy_memory",
+    "strategy_optimization"
+  ],
+  "missing_capabilities": [],
+  "architecture": {
+    "runtime.canon_reader": [
+      "pathlib",
+      "re"
+    ],
+    "runtime.execution_backend": [
+      "typing"
+    ],
+    "runtime.domain_contract": [
+      "abc"
+    ],
+    "runtime.hds_boundary": [],
+    "runtime.__init__": [],
+    "runtime.hds_schema": [],
+    "runtime.hds_guard": [],
+    "runtime.engine.enforcement_mapper": [
+      "runtime.models.enforcement_level",
+      "runtime.models.dry_run_result"
+    ],
+    "runtime.engine.proposal_validator": [],
+    "runtime.engine.policy_engine": [],
+    "runtime.engine.__init__": [],
+    "runtime.engine.decision_spine": [
+      "proposal_validator",
+      "policy_engine",
+      "decision_envelope_builder",
+      "ledger_writer",
+      "runtime.artifacts.artifact_registry"
+    ],
+    "runtime.engine.dry_run_engine": [
+      "runtime.models.dry_run_result",
+      "runtime.models.enforcement_level",
+      "runtime.engine.enforcement_mapper"
+    ],
+    "runtime.engine.decision_envelope_builder": [
+      "hashlib",
+      "json",
+      "uuid",
+      "datetime"
+    ],
+    "runtime.engine.ledger_writer": [
+      "json",
+      "hashlib",
+      "os",
+      "datetime"
+    ],
+    "runtime.layer2.state_transition_executor": [
+      "typing"
+    ],
+    "runtime.layer2.policy_evaluator": [
+      "typing"
+    ],
+    "runtime.layer2.audit_trace_collector": [
+      "typing"
+    ],
+    "runtime.layer2.invariant_guard": [
+      "typing",
+      "runtime.layer2.exceptions"
+    ],
+    "runtime.layer2.transition_contract": [
+      "typing",
+      "runtime.layer2.exceptions"
+    ],
+    "runtime.layer2.__init__": [],
+    "runtime.layer2.control_engine": [
+      "typing",
+      "runtime.layer2.policy_evaluator",
+      "runtime.layer2.state_transition_executor",
+      "runtime.layer2.audit_trace_collector",
+      "runtime.layer2.transition_contract",
+      "runtime.layer2.invariant_guard",
+      "runtime.layer2.state_guard",
+      "runtime.layer2.exceptions"
+    ],
+    "runtime.layer2.exceptions": [],
+    "runtime.layer2.state_guard": [
+      "copy",
+      "typing",
+      "runtime.layer2.exceptions"
+    ],
+    "runtime.strategies.strategy_selector": [
+      "runtime.strategies.strategy_registry"
+    ],
+    "runtime.strategies.strategy_executor": [
+      "datetime",
+      "uuid",
+      "runtime.strategies.strategy_selector"
+    ],
+    "runtime.strategies.strategy_registry": [
+      "json",
+      "os",
+      "hashlib",
+      "datetime"
+    ],
+    "runtime.system.autonomous_cycle": [
+      "datetime",
+      "runtime.research.strategy_optimizer",
+      "runtime.system.evolution_log"
+    ],
+    "runtime.system.autonomy_controller": [
+      "time",
+      "runtime.evolution.research_supervisor"
+    ],
+    "runtime.system.system_map": [
+      "pathlib",
+      "runtime.system.architecture_graph"
+    ],
+    "runtime.system.evolution_log": [
+      "json",
+      "datetime",
+      "pathlib"
+    ],
+    "runtime.system.auto_research_trigger": [
+      "runtime.research.performance_feedback_engine",
+      "runtime.research.research_orchestrator"
+    ],
+    "runtime.system.system_knowledge": [
+      "json",
+      "os",
+      "datetime",
+      "runtime.system.system_map",
+      "runtime.system.architecture_graph"
+    ],
+    "runtime.system.architecture_graph": [
+      "ast",
+      "pathlib"
+    ],
+    "runtime.credit.credit_sim_v0_1": [
+      "runtime.modules.credit_validation.credit_domain_policy",
+      "runtime.domain_contract",
+      "runtime.trading.deterministic_utils",
+      "runtime.governance.execution_boundary"
+    ],
+    "runtime.validation.replay_validator": [
+      "json",
+      "hashlib",
+      "json"
+    ],
+    "runtime.validation.block3_boundary_validator": [
+      "re"
+    ],
+    "runtime.trading.deterministic_utils": [
+      "hashlib",
+      "json",
+      "numpy",
+      "types"
+    ],
+    "runtime.trading.rolling_sim_v0_1": [
+      "runtime.modules.trading_validation.trading_policy",
+      "runtime.domain_contract",
+      "runtime.trading.deterministic_utils",
+      "runtime.governance.execution_boundary"
+    ],
+    "runtime.trading.scoring_components": [
+      "numpy"
+    ],
+    "runtime.trading.config_loader": [
+      "deterministic_utils"
+    ],
+    "runtime.trading.ranking_engine": [
+      "scoring_components"
+    ],
+    "runtime.history.ledger_integrity": [
+      "json",
+      "hashlib",
+      "pathlib"
+    ],
+    "runtime.ledger.decision_ledger": [
+      "json",
+      "os",
+      "datetime"
+    ],
+    "runtime.memory.strategy_memory": [
+      "json",
+      "os",
+      "datetime"
+    ],
+    "runtime.examples.simple_strategy": [],
+    "runtime.examples.run_first_experiment": [
+      "runtime.research.idea_engine",
+      "runtime.research.experiment_engine",
+      "runtime.research.evaluation_engine",
+      "runtime.examples.simple_strategy"
+    ],
+    "runtime.examples.__init__": [],
+    "runtime.examples.run_research_cycle": [
+      "runtime.research.idea_engine",
+      "runtime.research.experiment_engine",
+      "runtime.research.evaluation_engine",
+      "runtime.evolution.evolution_engine",
+      "runtime.examples.simple_strategy"
+    ],
+    "runtime.governance.decision_envelope": [
+      "dataclasses",
+      "typing",
+      "runtime.trading.deterministic_utils"
+    ],
+    "runtime.governance.execution_boundary": [
+      "typing",
+      "runtime.governance.decision_envelope",
+      "runtime.governance.chain_verifier"
+    ],
+    "runtime.governance.__init__": [],
+    "runtime.governance.chain_verifier": [
+      "typing",
+      "runtime.governance.decision_envelope",
+      "runtime.trading.deterministic_utils"
+    ],
+    "runtime.governance.governance_audit": [
+      "dataclasses",
+      "typing",
+      "runtime.trading.decision_envelope",
+      "runtime.trading.chain_verifier"
+    ],
+    "runtime.governance.replay_engine": [
+      "typing",
+      "runtime.governance.chain_verifier",
+      "runtime.governance.decision_envelope"
+    ],
+    "runtime.governance.run_manifest": [
+      "dataclasses",
+      "typing",
+      "runtime.governance.decision_envelope",
+      "runtime.governance.chain_verifier",
+      "runtime.trading.deterministic_utils"
+    ],
+    "runtime.replay.replay_divergence": [
+      "json",
+      "runtime.replay.replay_engine",
+      "runtime.engine.policy_engine"
+    ],
+    "runtime.replay.replay_engine": [
+      "json",
+      "hashlib",
+      "pathlib",
+      "runtime.engine.policy_engine"
+    ],
+    "runtime.signals.runtime_signal_manager": [
+      "os",
+      "time"
+    ],
+    "runtime.market.market_simulator": [
+      "random"
+    ],
+    "runtime.market.regime_detector": [],
+    "runtime.market.transaction_cost_engine": [],
+    "runtime.market.market_regime_engine": [
+      "random"
+    ],
+    "runtime.analytics.outcome_engine": [
+      "json",
+      "os"
+    ],
+    "runtime.analytics.decision_metrics": [
+      "json",
+      "pathlib",
+      "collections"
+    ],
+    "runtime.experiments.experiment_engine": [
+      "uuid",
+      "json",
+      "datetime",
+      "pathlib",
+      "runtime.engine.decision_spine"
+    ],
+    "runtime.experiments.experiment_engine_market_adapter": [
+      "runtime.market.market_simulator"
+    ],
+    "runtime.research.evaluation_engine": [],
+    "runtime.research.experiment_engine": [
+      "hashlib"
+    ],
+    "runtime.research.idea_engine": [
+      "uuid",
+      "datetime"
+    ],
+    "runtime.research.__init__": [],
+    "runtime.research.experiment_runner": [
+      "runtime.market.market_regime_engine",
+      "runtime.market.market_simulator",
+      "runtime.research.experiment_database"
+    ],
+    "runtime.research.experiment_database": [
+      "json",
+      "pathlib",
+      "datetime"
+    ],
+    "runtime.research.performance_feedback_engine": [
+      "runtime.analytics.outcome_engine"
+    ],
+    "runtime.research.strategy_registry": [
+      "json",
+      "pathlib"
+    ],
+    "runtime.research.research_orchestrator": [
+      "time",
+      "random",
+      "runtime.research.idea_engine",
+      "runtime.research.experiment_engine",
+      "runtime.research.evaluation_engine",
+      "runtime.evolution.evolution_engine",
+      "runtime.evolution.strategy_mutation_engine",
+      "runtime.artifacts.artifact_registry",
+      "runtime.production.strategy_promotion_engine",
+      "runtime.memory.strategy_memory",
+      "runtime.examples.simple_strategy"
+    ],
+    "runtime.research.regime_analyzer": [
+      "runtime.research.experiment_database"
+    ],
+    "runtime.research.strategy_optimizer": [
+      "random",
+      "runtime.research.experiment_runner",
+      "runtime.research.strategy_registry"
+    ],
+    "runtime.promotion.promotion_engine": [],
+    "runtime.promotion.__init__": [],
+    "runtime.promotion.promotion_gate": [
+      "datetime",
+      "runtime.strategies.strategy_registry"
+    ],
+    "runtime.evolution.evolution_engine": [
+      "random"
+    ],
+    "runtime.evolution.genome_population": [
+      "random",
+      "json",
+      "runtime.evolution.strategy_genome",
+      "runtime.experiments.experiment_engine",
+      "runtime.scenarios.scenario_engine",
+      "runtime.evolution.fitness_engine"
+    ],
+    "runtime.evolution.strategy_search": [
+      "random",
+      "uuid",
+      "json",
+      "runtime.experiments.experiment_engine",
+      "runtime.evolution.strategy_registry",
+      "runtime.scenarios.scenario_engine"
+    ],
+    "runtime.evolution.fitness_engine": [
+      "math"
+    ],
+    "runtime.evolution.generation_manager": [
+      "random",
+      "runtime.research.strategy_optimizer",
+      "runtime.research.experiment_runner",
+      "runtime.research.strategy_registry"
+    ],
+    "runtime.evolution.fitness_metrics": [
+      "math"
+    ],
+    "runtime.evolution.strategy_promotion_gate": [
+      "runtime.evolution.strategy_registry"
+    ],
+    "runtime.evolution.strategy_genome": [
+      "random",
+      "uuid"
+    ],
+    "runtime.evolution.__init__": [],
+    "runtime.evolution.strategy_mutation_engine": [
+      "random"
+    ],
+    "runtime.evolution.regime_strategy_evaluator": [
+      "runtime.market.market_regime_engine",
+      "runtime.market.market_simulator",
+      "runtime.market.transaction_cost_engine",
+      "runtime.evolution.fitness_metrics",
+      "runtime.evolution.strategy_evaluator"
+    ],
+    "runtime.evolution.strategy_evaluator": [
+      "runtime.experiments.experiment_engine",
+      "runtime.experiments.experiment_engine_market_adapter",
+      "runtime.scenarios.scenario_engine",
+      "runtime.evolution.fitness_engine",
+      "runtime.evolution.fitness_metrics"
+    ],
+    "runtime.evolution.strategy_registry": [
+      "json",
+      "pathlib",
+      "datetime"
+    ],
+    "runtime.evolution.research_supervisor": [
+      "datetime",
+      "runtime.evolution.generation_manager",
+      "runtime.system.evolution_log",
+      "runtime.system.system_knowledge"
+    ],
+    "runtime.development.capability_gap_detector": [
+      "json",
+      "os",
+      "datetime"
+    ],
+    "runtime.development.mutation_validator": [
+      "pathlib"
+    ],
+    "runtime.development.architecture_agent": [
+      "datetime"
+    ],
+    "runtime.development.dev_orchestrator": [
+      "datetime",
+      "runtime.development.mutation_validator",
+      "runtime.development.code_generator",
+      "runtime.system.system_knowledge",
+      "runtime.development.capability_gap_detector"
+    ],
+    "runtime.development.code_generator": [
+      "os",
+      "pathlib",
+      "runtime.development.mutation_validator"
+    ],
+    "runtime.scenarios.scenario_engine": [
+      "hashlib",
+      "json"
+    ],
+    "runtime.portfolio.portfolio_engine": [],
+    "runtime.artifacts.artifact_registry": [
+      "json",
+      "os",
+      "hashlib",
+      "datetime"
+    ],
+    "runtime.artifacts.__init__": [],
+    "runtime.safety.runtime_risk_guard": [
+      "os",
+      "json",
+      "datetime"
+    ],
+    "runtime.models.enforcement_level": [
+      "enum"
+    ],
+    "runtime.models.__init__": [],
+    "runtime.models.runtime_context": [
+      "runtime.adapters.authority_adapter",
+      "runtime.adapters.anchor_adapter"
+    ],
+    "runtime.models.dry_run_result": [
+      "enum"
+    ],
+    "runtime.models.execution_intent": [],
+    "runtime.orchestrator.runtime_loop": [
+      "time",
+      "runtime.strategies.strategy_executor",
+      "runtime.engine.decision_spine",
+      "runtime.signals.runtime_signal_manager",
+      "runtime.safety.runtime_risk_guard"
+    ],
+    "runtime.production.trading_runner": [
+      "time",
+      "random",
+      "runtime.production.strategy_promotion_engine",
+      "runtime.examples.simple_strategy",
+      "runtime.ledger.decision_ledger"
+    ],
+    "runtime.production.strategy_promotion_engine": [
+      "json",
+      "os",
+      "datetime"
+    ],
+    "runtime.modules.credit_validation.validator": [
+      "hashlib",
+      "json",
+      "typing",
+      "policy"
+    ],
+    "runtime.modules.credit_validation.policy": [
+      "hashlib",
+      "json",
+      "dataclasses",
+      "typing"
+    ],
+    "runtime.modules.credit_validation.credit_domain_policy": [
+      "runtime.domain_contract",
+      "runtime.modules.credit_validation.policy"
+    ],
+    "runtime.modules.trading_validation.correlation_penalty": [
+      "numpy"
+    ],
+    "runtime.modules.trading_validation.validator": [
+      "hashlib",
+      "json",
+      "typing",
+      "policy"
+    ],
+    "runtime.modules.trading_validation.policy": [
+      "hashlib",
+      "json",
+      "dataclasses",
+      "typing"
+    ],
+    "runtime.modules.trading_validation.trading_policy": [
+      "numpy",
+      "runtime.domain_contract",
+      "correlation_penalty"
+    ],
+    "runtime.modules.credit_validation.examples.industrial_demo_v1": [
+      "runtime.modules.credit_validation.validator",
+      "runtime.modules.credit_validation.policy",
+      "json"
+    ],
+    "runtime.modules.credit_validation.examples.demo_credit_case_v1": [
+      "runtime.modules.credit_validation.validator",
+      "runtime.modules.credit_validation.policy",
+      "json"
+    ],
+    "runtime.domains.trading.decision_to_intent": [
+      "__future__",
+      "typing"
+    ]
+  },
+  "core_systems": [
+    "runtime/engine/decision_spine.py",
+    "runtime/engine/ledger_writer.py",
+    "runtime/engine/policy_engine.py",
+    "runtime/evolution/evolution_engine.py",
+    "runtime/experiments/experiment_engine.py",
+    "runtime/experiments/experiment_engine_market_adapter.py",
+    "runtime/research/experiment_engine.py",
+    "runtime/research/experiment_runner.py",
+    "runtime/research/strategy_optimizer.py"
+  ],
+  "layers": {
+    "engine": [],
+    "research": [],
+    "evolution": [],
+    "analytics": [],
+    "development": [],
+    "domains": [],
+    "system": []
+  }
+}

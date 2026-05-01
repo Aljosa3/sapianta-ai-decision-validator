@@ -1,0 +1,34 @@
+{
+  "options": [
+    {
+      "id": "opt-1",
+      "title": "Proceed conservatively",
+      "rationale": "Maintains system stability under uncertainty.",
+      "consequences": [
+        "Lower short-term gain",
+        "Reduced risk exposure"
+      ],
+      "uncertainty": "Medium"
+    },
+    {
+      "id": "opt-2",
+      "title": "Delay decision",
+      "rationale": "Allows additional human assessment.",
+      "consequences": [
+        "Opportunity cost",
+        "Improved contextual clarity"
+      ],
+      "uncertainty": "Low"
+    }
+  ],
+  "meta": {
+    "version": "hds-json-output-v0.3",
+    "disclaimer": "Decision authority rests solely with the human operator.",
+    "timestamp": "2026-01-27T11:25:40Z",
+    "trace_id": "172a212b-f532-409e-acf0-82188553f59e",
+    "source": "cli",
+    "correlation_id": "hoi-adapter-v0.1",
+    "execution_context": "hoi->hds",
+    "audit_hint": "stdout-only"
+  }
+}
